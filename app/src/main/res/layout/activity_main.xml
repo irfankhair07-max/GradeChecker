@@ -17,7 +17,8 @@
         android:inputType="number" />
 
     <Button android:id="@+id/btnCheck"
-        android:layout_width="wrap_content"
+        style="@style/GradeButton"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Check" />
 
@@ -26,4 +27,9 @@
         android:layout_height="wrap_content"
         android:textSize="20sp" />
 
+    <Button android:id="@+id/btnClear"
+        style="@style/GradeButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clear" />
 </LinearLayout>
